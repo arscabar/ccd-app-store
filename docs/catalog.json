@@ -343,13 +343,13 @@
       "repo": "https://github.com/arscabar/ccd-app-ai-relay",
       "asset": "ai-relay.zip",
       "ref": "v1.0.2",
-      "sha256": "e14990ac5bb8f2a6c05ebf9d21dbc7aa1f6bf3876a33bb02277fd3fb9863801a",
+      "sha256": "83ad60ca08cce28c7e2b3bf1b0eee7786f1d20889771edb7da292d0c2fcfeaad",
       "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/icon.svg",
       "screenshots": [
         "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/chat.png",
         "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/preferences.png"
       ],
-      "updated": "2026-12-14T06:57:29Z",
+      "updated": "2026-12-14T12:50:44Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
