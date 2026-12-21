@@ -179,11 +179,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/chatgpt-dots-app",
-      "ref": "v1.2.1",
-      "sha256": "d9c792482d3301fca5064f9a4ecd40da9dff3b3c684f77160ccd294b6b7ea99d",
+      "ref": "v1.2.2",
+      "sha256": "7fde2de99321285be1f7d7161d7c367461c8f71386655238a7da3e147104d947",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-08T03:37:42Z",
+      "updated": "2026-12-21T09:36:56Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
@@ -270,11 +270,11 @@
         ]
       },
       "repo": "https://github.com/arscabar/km-bridge",
-      "ref": "v1.0.1",
-      "sha256": "a137726da0c3d9ac730a86cc766d7a8491f8a7e787608e887e87eb70227dcd47",
+      "ref": "v1.1.0",
+      "sha256": "26807f8f9fea50d52fe1d82219ddd55b30d9479a037458a5a5edcca8f592da78",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-08T03:42:13Z",
+      "updated": "2026-12-21T09:37:08Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
@@ -325,6 +325,28 @@
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
+    },
+    {
+      "id": "place-review",
+      "name": "Naver Place Review",
+      "tagline": "네이버 영수증 리뷰 · 사진 첨부와 태그 선택",
+      "description": "AI가 네이버 MY플레이스 영수증·음식 사진 첨부, 태그 선택, 리뷰 입력 및 등록까지 제어할 수 있는 Playwright 기반 Hub 내부 도구입니다.",
+      "category": "생산성·관리",
+      "tags": [
+        "생산성·관리"
+      ],
+      "requires": {
+        "ccd": ">=1.0.0"
+      },
+      "repo": "https://github.com/arscabar/ccd-app-place-review",
+      "ref": "v1.0.1",
+      "sha256": "86e5c1696210914187090acbb7f26c38b35e3ed4add2f5a56a76f3c484bf1730",
+      "icon": "",
+      "screenshots": [],
+      "updated": "2026-12-21T09:36:52Z",
+      "author": "arscabar",
+      "verified": true,
+      "added": "2026-12-21"
     }
   ]
 }
