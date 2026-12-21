@@ -10,7 +10,7 @@
       "id": "ai-relay",
       "name": "AI Relay",
       "tagline": "닷 · Muse · 피클 통합 대화와 원격 설정",
-      "description": "닷·Muse·피클을 한 창에서 호출하고 닷과 Muse의 원격 접속 범위를 관리합니다.",
+      "description": "닷·Muse·피클 대화와 백그라운드 자동 전달을 한 앱에서 관리합니다.",
       "category": "연동·서버",
       "tags": [
         "연동·서버"
@@ -20,14 +20,14 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-ai-relay",
       "asset": "ai-relay.zip",
-      "ref": "v1.0.2",
-      "sha256": "e14990ac5bb8f2a6c05ebf9d21dbc7aa1f6bf3876a33bb02277fd3fb9863801a",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/icon.svg",
+      "ref": "v1.0.3",
+      "sha256": "2892fece5bb2c8b76310e6afcd60de5daa8cc1917978659a8b403744b82d4056",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/chat.png",
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/preferences.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/screenshots/chat.png",
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/screenshots/preferences.png"
       ],
-      "updated": "2026-12-14T06:57:29Z",
+      "updated": "2026-12-21T09:45:27Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
@@ -100,11 +100,11 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-dots-relay",
       "asset": "dots-relay.zip",
-      "ref": "v1.0.2",
-      "sha256": "7cab2f5efb2f36302afa5da08d9efa79feb49f2e5fe37c5aa5472100e51b9565",
+      "ref": "v1.0.3",
+      "sha256": "25379bde3f604d92b3090f9a6d589bda72369d35753e62850d0c193dae78c797",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-14T03:08:34Z",
+      "updated": "2026-12-21T09:45:58Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
@@ -153,13 +153,13 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-muse-dots",
       "asset": "muse-dots.zip",
-      "ref": "v0.2.4",
-      "sha256": "7cccc112a9cb1bbd04b6e407d7d89051dc077066e169bcf1cf06eb4f28423fb4",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/icon.svg",
+      "ref": "v0.2.5",
+      "sha256": "d7945b462fe090a31e2c538286a61da0c6661fa4eef2db05e458c1b4c7d77f56",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.5/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/screenshots/chat.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.5/screenshots/chat.png"
       ],
-      "updated": "2026-12-14T06:57:24Z",
+      "updated": "2026-12-21T09:45:39Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
