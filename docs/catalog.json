@@ -317,11 +317,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-place-review",
-      "ref": "v1.0.1",
-      "sha256": "86e5c1696210914187090acbb7f26c38b35e3ed4add2f5a56a76f3c484bf1730",
+      "ref": "v1.0.2",
+      "sha256": "25bed250f336c9e841e4f7c990d2e42038d0211bb73f3441512f2b9621036dea",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-21T09:36:52Z",
+      "updated": "",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-21"
