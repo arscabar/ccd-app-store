@@ -123,22 +123,22 @@
     {
       "id": "pickle",
       "name": "Pickle Link",
-      "tagline": "Chat with the Pickle phone agent from the hub — web chores, its own questions, hub sessions, and an Android device it can drive",
-      "description": "A chat with the Pickle phone agent inside the hub, drawn like a session chat, with a floating 🥒 button on every view. Write web work (search, research, sign-ups, web forms) in the chat or from a session with `ccd pickle add`; Pickle opens a login-protected HTTPS page on its own schedule, does the work and writes back, and can start a conversation itself. Optionally Pickle may open hub sessions (after your OK) and work in them. Replies show in the chat, on the control bot, as a taskbar badge in the desktop app and as a notice in the session that asked. Files go both ways as @F3 mentions: images show inline, call recordings are transcribed on your PC. Optionally give Pickle an Android device to drive like a web page (a Redroid emulator and/or a real phone over adb, both selectable) through the included android-bridge — see android-bridge/README.md.",
-      "category": "연동·서버",
+      "tagline": "Chat with the Pickle phone agent from the hub: web chores, its own questions, and (if you allow) hub sessions",
+      "description": "A chat with the Pickle phone agent inside the hub, drawn like a session chat, with a floating ?? button on every view. Write web work (search, research, sign-ups, web forms) in the chat or from a session with `ccd pickle add`; Pickle opens a login-protected HTTPS page on its own schedule, does the work and writes back, and can start a conversation itself. Optionally Pickle may open hub sessions (after your OK) and work in them. Replies show in the chat, on the control bot, as a taskbar badge in the desktop app and as a notice in the session that asked. Files go both ways as @F3 mentions: images show inline, call recordings are transcribed on your PC. Optionally give Pickle an Android device to drive like a web page (a Redroid emulator and/or a real phone over adb, both selectable) through the included android-bridge ? see android-bridge/README.md.",
+      "category": "?????",
       "tags": [
-        "연동·서버"
+        "?????"
       ],
       "requires": {
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/JaekunE2/ccd-app-pickle",
       "asset": "pickle.zip",
-      "ref": "v1.3.0",
-      "sha256": "97c7ac51795259deca8bedc7bbfd86dd20190f9f41b68bf2e2f3538057cec764",
-      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-pickle/v1.3.0/icon.svg",
+      "ref": "v1.4.0",
+      "sha256": "2ebb23d6b3467e123aa0146d07f044c8bc2e2faef6f07a6cd640d84aa8b8388d",
+      "icon": "https://raw.githubusercontent.com/JaekunE2/ccd-app-pickle/v1.4.0/icon.svg",
       "screenshots": [],
-      "updated": "2026-12-06T10:34:06Z",
+      "updated": "2026-12-13T16:35:37Z",
       "author": "JaekunE2",
       "verified": true,
       "added": "2026-12-03",
@@ -201,11 +201,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-dots-relay",
-      "ref": "v1.0.2",
-      "sha256": "7cab2f5efb2f36302afa5da08d9efa79feb49f2e5fe37c5aa5472100e51b9565",
+      "ref": "v1.0.3",
+      "sha256": "25379bde3f604d92b3090f9a6d589bda72369d35753e62850d0c193dae78c797",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-14T03:08:34Z",
+      "updated": "2026-12-21T09:45:58Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08",
@@ -225,11 +225,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-chbook",
-      "ref": "v1.0.0",
-      "sha256": "c793df04c992cb748132180bada438cc8f4289a68e4c398232b9dcfb1c059ece",
+      "ref": "v1.0.1",
+      "sha256": "2664342d2d89fcd95cd9db042db291caaf4e8ace97048024dcfc940222088201",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-07T02:53:35Z",
+      "updated": "2026-12-21T09:46:25Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
@@ -247,11 +247,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-gemini-notebook",
-      "ref": "v1.0.0",
-      "sha256": "d904419a90e771837c8a8df5a6513c88e240a42acf148523f2020b266d8b71f9",
+      "ref": "v1.0.1",
+      "sha256": "bf89dd0120f3d20d41be82976c06c8c4ddf7f1272c88cd5e36feba0b7566498d",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-07T02:54:42Z",
+      "updated": "2026-12-21T09:46:10Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
@@ -332,7 +332,7 @@
       "id": "ai-relay",
       "name": "AI Relay",
       "tagline": "닷 · Muse · 피클 통합 대화와 원격 설정",
-      "description": "닷·Muse·피클을 한 창에서 호출하고 닷과 Muse의 원격 접속 범위를 관리합니다.",
+      "description": "닷·Muse·피클 대화와 백그라운드 자동 전달을 한 앱에서 관리합니다.",
       "category": "연동·서버",
       "tags": [
         "연동·서버"
@@ -342,14 +342,14 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-ai-relay",
       "asset": "ai-relay.zip",
-      "ref": "v1.0.2",
-      "sha256": "83ad60ca08cce28c7e2b3bf1b0eee7786f1d20889771edb7da292d0c2fcfeaad",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/icon.svg",
+      "ref": "v1.0.3",
+      "sha256": "2892fece5bb2c8b76310e6afcd60de5daa8cc1917978659a8b403744b82d4056",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/chat.png",
-        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.2/screenshots/preferences.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/screenshots/chat.png",
+        "https://raw.githubusercontent.com/arscabar/ccd-app-ai-relay/v1.0.3/screenshots/preferences.png"
       ],
-      "updated": "2026-12-14T12:50:44Z",
+      "updated": "2026-12-21T09:45:27Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
@@ -369,13 +369,13 @@
       },
       "repo": "https://github.com/arscabar/ccd-app-muse-dots",
       "asset": "muse-dots.zip",
-      "ref": "v0.2.4",
-      "sha256": "7cccc112a9cb1bbd04b6e407d7d89051dc077066e169bcf1cf06eb4f28423fb4",
-      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/icon.svg",
+      "ref": "v0.2.5",
+      "sha256": "d7945b462fe090a31e2c538286a61da0c6661fa4eef2db05e458c1b4c7d77f56",
+      "icon": "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.5/icon.svg",
       "screenshots": [
-        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.4/screenshots/chat.png"
+        "https://raw.githubusercontent.com/arscabar/ccd-app-muse-dots/v0.2.5/screenshots/chat.png"
       ],
-      "updated": "2026-12-14T06:57:24Z",
+      "updated": "2026-12-21T09:45:39Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-14",
