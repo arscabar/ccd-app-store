@@ -189,28 +189,6 @@
       "added": "2026-12-08"
     },
     {
-      "id": "dots-relay",
-      "name": "Dots ↔ Pickle 릴레이",
-      "tagline": "백그라운드 Dots ↔ Pickle 양방향 릴레이 · 출처 태깅 · 왕복 상한 설정",
-      "description": "Hub UI 탭을 닫아두어도 백그라운드에서 클라우드 Dots와 로컬 Hub·Pickle 간 양방향 데이터 고도화 루프를 상시 중계합니다.",
-      "category": "연구·자동화",
-      "tags": [
-        "연구·자동화"
-      ],
-      "requires": {
-        "ccd": ">=1.0.0"
-      },
-      "repo": "https://github.com/arscabar/ccd-app-dots-relay",
-      "ref": "v1.0.1",
-      "sha256": "4aa964ca8a204a07bb41f99d57fa9a16162ae278402da8669b852844b472fa2a",
-      "icon": "",
-      "screenshots": [],
-      "updated": "2026-12-08T03:37:54Z",
-      "author": "arscabar",
-      "verified": true,
-      "added": "2026-12-08"
-    },
-    {
       "id": "chbook",
       "name": "CHBook",
       "tagline": "PC·에이전트 간 환경 이슈·토론·재현 체크·상태 관리 (ccd chbook 자동 설치)",
@@ -223,11 +201,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-chbook",
-      "ref": "v1.0.0",
-      "sha256": "c793df04c992cb748132180bada438cc8f4289a68e4c398232b9dcfb1c059ece",
+      "ref": "v1.0.1",
+      "sha256": "2664342d2d89fcd95cd9db042db291caaf4e8ace97048024dcfc940222088201",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-07T02:53:35Z",
+      "updated": "2026-12-21T09:46:25Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
@@ -245,11 +223,11 @@
         "ccd": ">=1.0.0"
       },
       "repo": "https://github.com/arscabar/ccd-app-gemini-notebook",
-      "ref": "v1.0.0",
-      "sha256": "d904419a90e771837c8a8df5a6513c88e240a42acf148523f2020b266d8b71f9",
+      "ref": "v1.0.1",
+      "sha256": "bf89dd0120f3d20d41be82976c06c8c4ddf7f1272c88cd5e36feba0b7566498d",
       "icon": "",
       "screenshots": [],
-      "updated": "2026-12-07T02:54:42Z",
+      "updated": "2026-12-21T09:46:10Z",
       "author": "arscabar",
       "verified": true,
       "added": "2026-12-08"
